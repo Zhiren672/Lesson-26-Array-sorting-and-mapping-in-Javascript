@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="demo"></h1>
+    <h1 id="laptop"></h1>
+
+    <script>
+
+
+        var arr = [1, 4, 6, 7, 3, 9]
+        function myfunction(num) {
+            return num * 10
+
+        }
+        var newarr = arr.map(myfunction)
+        document.getElementById("demo").innerHTML = newarr
+
+        var n = ["david", "mason", "sam"]
+        function xyz(name) {
+            return "mr. " + name
+
+        }
+        var newname = n.map(xyz)
+        document.getElementById("laptop").innerHTML = newname
+
+        var ars = [2,4,6,9,3]
+        ars.reverse()
+        document.getElementById("demo").innerHTML= ars
+    </script>
+</body>
+
+</html>

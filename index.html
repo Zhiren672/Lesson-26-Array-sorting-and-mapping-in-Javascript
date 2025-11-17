@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="demo"></h1>
+    <button onclick="abc()">click here for ascending </button>
+    <button onclick="phone()">click here for descending</button>
+     <script>
+
+
+
+
+var arr = [ 1 , 18 , 34 , 94 , 56 , 6]
+
+document.getElementById("demo").innerHTML= arr
+ function abc(){
+        arr.sort(function(a,b){return a-b})
+
+        document.getElementById("demo").innerHTML= arr
+ }
+
+ function phone(){
+    arr.sort(function(a,b){return b-a })
+    document.getElementById("demo").innerHTML= arr
+ }
+     </script>
+</body>
+</html>
